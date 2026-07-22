@@ -1,5 +1,9 @@
 # Summarise AUDPC for Experimental Plant Disease Data
 
+Calculates the Area Under the Disease Progress Curve (AUDPC) across
+multiple treatments or replicates in a data frame, with options for
+plateau removal, time truncation, and control efficacy calculation.
+
 ## Usage
 
 ``` r
@@ -51,9 +55,9 @@ summarise_audpc(
 - relative_to:
 
   A character string specifying the control treatment level. If
-  provided, calculates relative AUDPC (\\ (\\
+  provided, calculates relative AUDPC (percentage) and control efficacy
+  (percentage). Defaults to `NULL`.
 
-A data frame with summarized AUDPC metrics per group. Calculates the
-Area Under the Disease Progress Curve (AUDPC) across multiple treatments
-or replicates in a data frame, with options for plateau removal, time
-truncation, and control efficacy calculation.
+## Value
+
+A data frame with summarized AUDPC metrics per group.
