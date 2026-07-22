@@ -128,8 +128,8 @@ truncate_epidemic_time <- function(data, time_col, disease_col, group_cols) {
 #' @param standardize Logical. If \code{TRUE}, standardizes AUDPC by epidemic
 #'   duration. Defaults to \code{FALSE}.
 #' @param relative_to A character string specifying the control treatment
-#'   level. If provided, calculates relative AUDPC (\%) and control efficacy
-#'   (\%). Defaults to \code{NULL}.
+#'   level. If provided, calculates relative AUDPC (percentage) and control efficacy
+#'   (percentage). Defaults to \code{NULL}.
 #'
 #' @return A data frame with summarized AUDPC metrics per group.
 #' @export

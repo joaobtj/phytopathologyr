@@ -34,8 +34,8 @@ common time frame across groups. Defaults to \code{TRUE}.}
 duration. Defaults to \code{FALSE}.}
 
 \item{relative_to}{A character string specifying the control treatment
-level. If provided, calculates relative AUDPC (\\%) and control efficacy
-(\\%). Defaults to \code{NULL}.}
+level. If provided, calculates relative AUDPC (percentage) and control efficacy
+(percentage). Defaults to \code{NULL}.}
 }
 \value{
 A data frame with summarized AUDPC metrics per group.
